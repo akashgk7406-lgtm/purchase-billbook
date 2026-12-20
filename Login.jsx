@@ -14,10 +14,8 @@ export default function Login() {
       setError('Enter your email and password.');
       return;
     }
-    setBusy(true);
-    const { error: err } = await supabase.auth.signInWithPassword({ email: email.trim(), password });
-    setBusy(false);
-    if (err) setError(err.message === 'Invalid login credentials' ? 'Wrong email or password. Please try again.' : err.message);
+    const EMAIL = "akashagk9008@gmail.com";
+    const PASSWORD = "Password123";
   };
 
   return (
